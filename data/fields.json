@@ -1,0 +1,8 @@
+{
+ "dataset_note":"Synthetic demonstration records only.",
+ "fields":[
+  {"field_id":"F001","crop":"tomato","area_acres":2.0,"soil_moisture":24.0,"forecast":"clear"},
+  {"field_id":"F002","crop":"rice","area_acres":1.5,"soil_moisture":52.0,"forecast":"rain"},
+  {"field_id":"F003","crop":"maize","area_acres":3.0,"soil_moisture":29.0,"forecast":"clear"}
+ ]
+}

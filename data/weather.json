@@ -1,0 +1,8 @@
+{
+ "dataset_note":"Mock forecast records created for assignment testing.",
+ "forecasts":[
+  {"region":"demo-east","date":"2026-12-10","condition":"clear"},
+  {"region":"demo-east","date":"2026-12-11","condition":"rain"},
+  {"region":"demo-west","date":"2026-12-11","condition":"clear"}
+ ]
+}

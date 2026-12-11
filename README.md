@@ -26,7 +26,7 @@ Run tests: `pytest -q`
 6. Why did you recommend that?
 7. Start over
 
-## Suggested ownership (confirm with all members)
+## ownership
 - Parvadhavarthni: intent_detector.py and entity_extractor.py
 - Gautham: dialogue_manager.py and integration
 - Puja Sai: irrigation_engine.py and data/
